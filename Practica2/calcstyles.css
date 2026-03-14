@@ -1,0 +1,52 @@
+body{
+    background-image: url('fondo2.png');
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.limp{
+    width:80px;
+    height:50px;
+    background-color: rgba(128, 252, 12, 0.445);
+}
+
+.chupapi{
+    place-items: center;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(241, 221, 221, 0.148);
+    border-radius: 25px;
+    width:300px;
+    padding:10px;
+}
+
+button{
+    border-radius: 25px;
+    width:50px;
+    height:50px;
+    padding: 15px;
+    font-size: large;
+    font-family: 'Franklin Gothic Medium';
+    background: transparent;
+    box-shadow: -4px -4px 15px rgba(255, 255, 255, 0.378), 4px 4px 15px rgba(255, 255, 255, 0.378);
+}
+
+.otrobut{
+    background-color: rgba(128, 252, 12, 0.445);
+}
+
+input{
+    text-align: right;
+    font-size: 35px;
+    font-family: 'Franklin Gothic Medium';
+    cursor: pointer;
+    border: 0;
+    border-radius: 25px;
+    width:230px;
+    height:70px;
+    background: transparent;
+    box-shadow: -4px -4px 15px rgba(255, 255, 255, 0.378), 4px 4px 15px rgba(255, 255, 255, 0.378);
+    
+}
